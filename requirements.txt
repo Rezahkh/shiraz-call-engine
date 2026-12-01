@@ -1,4 +1,0 @@
-python-telegram-bot==21.10
-Pyrogram==2.0.106
-py-tgcalls>=2.2.11,<3.0
-TgCrypto>=1.2.5
